@@ -2,6 +2,9 @@
 
 A comprehensive MERN stack web application designed to help users manage diabetes, obesity, and heart disease through culturally appropriate meal plans and food tracking, focusing on traditional Sri Lankan foods.
 
+##Live Website
+[View Sri Lankan Nutrition] (https://nutritionadvisor-plum.vercel.app/)
+
 ## 🌟 Features
 
 ### Core Functionality
