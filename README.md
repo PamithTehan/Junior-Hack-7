@@ -17,11 +17,11 @@ A comprehensive MERN stack web application designed to help users manage diabete
 - **Recipe Collection** - Traditional Sri Lankan recipes with nutritional information
 
 ### Technical Features
-- **Multi-language Support** - English, Sinhala, and Tamil
-- **Responsive Design** - Mobile-first approach with Tailwind CSS
-- **Real-time Updates** - Redux state management for seamless user experience
-- **Image Upload** - Cloudinary integration for food and recipe images
-- **Protected Routes** - Secure access control for authenticated users
+- **Multi-language Support** - English, Sinhala, and Tamil.
+- **Responsive Design** - Mobile-first approach with Tailwind CSS.
+- **Real-time Updates** - Redux state management for seamless user experience.
+- **Image Upload** - Cloudinary integration for food and recipe .
+- **Protected Routes** - Secure access control for authenticated users.
 
 ## 🛠️ Technology Stack
 
