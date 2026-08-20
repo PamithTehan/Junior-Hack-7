@@ -37,14 +37,14 @@ A comprehensive MERN stack web application designed to help users manage diabete
 - **date-fns** - Date manipulation utilities
 
 ### Backend
-- **Node.js** - JavaScript runtime
-- **Express 5** - Web application framework
-- **MongoDB** - NoSQL database
-- **Mongoose** - MongoDB object modeling
-- **JWT** - JSON Web Tokens for authentication
-- **BCrypt** - Password hashing
-- **Cloudinary** - Cloud-based image storage
-- **Multer** - File upload middleware
+- **Node.js** - JavaScript runtime.
+- **Express 5** - Web application framework.
+- **MongoDB** - NoSQL database.
+- **Mongoose** - MongoDB object modeling.
+- **JWT** - JSON Web Tokens for authentication.
+- **BCrypt** - Password hashing.
+- **Cloudinary** - Cloud-based image storage.
+- **Multer** - File upload middleware.
 
 ## 📁 Project Structure
 
