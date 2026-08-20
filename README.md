@@ -33,8 +33,8 @@ A comprehensive MERN stack web application designed to help users manage diabete
 - **Tailwind CSS v4** - Utility-first CSS framework
 - **React Hook Form** - Form handling and validation
 - **Axios** - HTTP client for API calls
-- **Recharts** - Data visualization library
-- **date-fns** - Date manipulation utilities
+- **Recharts** - Data visualization library.
+- **date-fns** - Date manipulation utilities.
 
 ### Backend
 - **Node.js** - JavaScript runtime.
